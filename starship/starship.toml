@@ -1,0 +1,44 @@
+# ~/.config/starship.toml
+
+add_newline = false
+
+[line_break]
+disabled = true
+
+[character]
+success_symbol = "[➜](bold green)"
+error_symbol = "[✗](bold red)"
+
+# Arată folderul curent
+[directory]
+style = "blue"
+truncation_length = 3
+truncate_to_repo = false
+
+# Arată statusul de Git (foarte util)
+[git_branch]
+symbol = " "
+style = "purple"
+
+[git_status]
+style = "red"
+
+# Arată ce versiune de Python/Node e activă
+[package]
+disabled = true
+
+[nodejs]
+symbol = " "
+style = "green"
+
+[python]
+symbol = " "
+style = "yellow"
+
+# CyberSec stuff (arată IP-ul dacă ești pe VPN, opțional)
+# Poți decomenta dacă vrei
+# [custom.vpn_ip]
+# command = "ip -4 addr show tun0 | grep -oP '(?<=inet\s)\d+(\.\d+){3}'"
+# when = "ip link show tun0"
+# symbol = " "
+# style = "bold red"

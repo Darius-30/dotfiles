@@ -1,0 +1,10 @@
+[opener]
+open = [
+  { run = 'cmd /c start "" "$@"', orphan = true, for = "windows" }
+]
+
+[open]
+rules = [
+  { name = "*", use = "open" }
+]
+

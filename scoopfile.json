@@ -1,0 +1,206 @@
+{
+    "apps": [
+        {
+            "Source": "main",
+            "Version": "25.01",
+            "Updated": "2025-12-13T14:40:35.4520103+02:00",
+            "Name": "7zip",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "1.18.0",
+            "Updated": "2025-12-13T23:11:26.7965672+02:00",
+            "Name": "chafa",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "3.14.1",
+            "Updated": "2025-12-13T21:19:59.7441397+02:00",
+            "Name": "dark",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "0.23.4",
+            "Updated": "2025-12-13T21:13:38.4879611+02:00",
+            "Name": "eza",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "10.3.0",
+            "Updated": "2025-12-13T21:45:25.0661105+02:00",
+            "Name": "fd",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "8.0.1",
+            "Updated": "2025-12-13T21:45:22.0177141+02:00",
+            "Name": "ffmpeg",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "5.45",
+            "Updated": "2025-12-13T21:53:16.906826+02:00",
+            "Name": "file",
+            "Info": ""
+        },
+        {
+            "Source": "nerd-fonts",
+            "Version": "3.4.0",
+            "Updated": "2025-12-13T20:51:55.4538324+02:00",
+            "Name": "FiraCode-NF",
+            "Info": ""
+        },
+        {
+            "Source": "extras",
+            "Version": "2.0.3",
+            "Updated": "2025-12-13T15:00:24.7610231+02:00",
+            "Name": "flow-launcher",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "0.67.0",
+            "Updated": "2025-12-13T22:36:50.1757174+02:00",
+            "Name": "fzf",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "13.2.0",
+            "Updated": "2025-12-13T16:48:26.0440389+02:00",
+            "Name": "gcc",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "2.52.0",
+            "Updated": "2025-12-13T14:43:22.6462865+02:00",
+            "Name": "git",
+            "Info": ""
+        },
+        {
+            "Source": "extras",
+            "Version": "3.9.1",
+            "Updated": "2025-12-13T15:03:40.1150773+02:00",
+            "Name": "glazewm",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "7.1.2-10",
+            "Updated": "2025-12-13T22:37:39.840148+02:00",
+            "Name": "imagemagick",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "2.66.1",
+            "Updated": "2025-12-13T22:37:20.792073+02:00",
+            "Name": "innounp",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "1.8.1",
+            "Updated": "2025-12-13T22:37:51.4298396+02:00",
+            "Name": "jq",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "4.4.1",
+            "Updated": "2025-12-13T16:48:44.1733649+02:00",
+            "Name": "make",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "0.11.5",
+            "Updated": "2025-12-13T15:34:12.0253673+02:00",
+            "Name": "neovim",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "24.12.0",
+            "Updated": "2025-12-13T21:26:33.184349+02:00",
+            "Name": "nodejs-lts",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "25.12.0-0",
+            "Updated": "2025-12-13T21:45:24.084199+02:00",
+            "Name": "poppler",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "3.14.2",
+            "Updated": "2025-12-13T21:20:53.192151+02:00",
+            "Name": "python",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "15.1.0",
+            "Updated": "2025-12-13T21:45:26.2003962+02:00",
+            "Name": "ripgrep",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "1.24.1",
+            "Updated": "2025-12-13T21:02:51.4592578+02:00",
+            "Name": "starship",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "0.26.2",
+            "Updated": "2025-12-13T16:48:37.2108432+02:00",
+            "Name": "tree-sitter",
+            "Info": ""
+        },
+        {
+            "Source": "extras",
+            "Version": "3.1.1",
+            "Updated": "2025-12-13T15:05:07.9620115+02:00",
+            "Name": "zebar",
+            "Info": ""
+        },
+        {
+            "Source": "main",
+            "Version": "0.9.8",
+            "Updated": "2025-12-13T21:45:26.9572841+02:00",
+            "Name": "zoxide",
+            "Info": ""
+        }
+    ],
+    "buckets": [
+        {
+            "Name": "main",
+            "Source": "https://github.com/ScoopInstaller/Main",
+            "Updated": "2025-12-13T22:30:52+02:00",
+            "Manifests": 1413
+        },
+        {
+            "Name": "extras",
+            "Source": "https://github.com/ScoopInstaller/Extras",
+            "Updated": "2025-12-13T22:28:44+02:00",
+            "Manifests": 2229
+        },
+        {
+            "Name": "nerd-fonts",
+            "Source": "https://github.com/matthewjberger/scoop-nerd-fonts",
+            "Updated": "2025-12-10T06:39:26+02:00",
+            "Manifests": 367
+        }
+    ]
+}
